@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@snowui-design-system/resource-base':
-        specifier: ^1.0.30
-        version: 1.0.30
+        specifier: ^1.0.32
+        version: 1.0.32
       react:
         specifier: '>=18 <21'
         version: 18.3.1
@@ -390,8 +390,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@snowui-design-system/resource-base@1.0.30':
-    resolution: {integrity: sha512-u60fTr513yQ8rn/IdanUm62HMVt5jCVa77jCPuwNdiigeouSo0KHkpJXkSEPpU/5dW5Gp+Z+wczzvGXNuTSHnw==}
+  '@snowui-design-system/resource-base@1.0.32':
+    resolution: {integrity: sha512-lOsgfRbkd4EFYalfitLp8gyBP4MO1q8eiBgjV/w+Vtlmct2dU1lXUrTxjpD3MTB+bKhGZtVNhNhX2zirxJOBQQ==}
 
   '@svgr/babel-plugin-add-jsx-attribute@8.0.0':
     resolution: {integrity: sha512-b9MIk7yhdS1pMCZM8VeNfUlSKVRhsHZNMl5O9SfaX0l0t5wjdgu4IDzGB8bpnGBBOjGST3rRFVsaaEtI4W6f7g==}
@@ -1226,7 +1226,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.53.2':
     optional: true
 
-  '@snowui-design-system/resource-base@1.0.30': {}
+  '@snowui-design-system/resource-base@1.0.32': {}
 
   '@svgr/babel-plugin-add-jsx-attribute@8.0.0(@babel/core@7.28.5)':
     dependencies:
